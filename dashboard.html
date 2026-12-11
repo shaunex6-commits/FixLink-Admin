@@ -78,14 +78,7 @@
             <option value="suspended">Suspended only</option>
           </select>
         </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr><th>Name</th><th>Trade</th><th>Location</th><th>Experience</th><th>Rating</th><th>From (₦)</th><th>Status</th><th>Plan</th><th>Account</th><th>Action</th></tr>
-            </thead>
-            <tbody id="proRows"></tbody>
-          </table>
-        </div>
+        <div class="pro-grid" id="proGrid"></div>
         <p class="placeholder-note" id="proNote">Loading professionals…</p>
       </div>
 
@@ -145,6 +138,13 @@
     </main>
   </div>
 
+  <div class="modal hidden" id="proModal">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="proModalClose" aria-label="Close">×</button>
+      <div id="proModalBody"></div>
+    </div>
+  </div>
+
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
   <script src="js/supabase-config.js"></script>
   <script src="js/guard.js"></script>
@@ -153,7 +153,6 @@
   <script src="js/customers.js"></script>
   <script src="js/professionals.js"></script>
   <script src="js/bookings.js"></script>
-  <script src="js/payments.js"></script>
   <script src="js/payments.js"></script>
   <script src="js/audit.js"></script>
   <script src="js/dashboard.js"></script>
